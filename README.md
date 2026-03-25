@@ -1,95 +1,75 @@
-# 🚀 QuickBite Food Delivery API  
-### FastAPI Internship Final Project — Innomatics Research Labs  
+# QuickBite Food Delivery API
+FastAPI Internship Final Project — Innomatics Research Labs
 
 ---
 
-## 📌 Project Overview  
+## Project Overview
+This project is a FastAPI-based backend application developed as part of the February 2026 Internship at Innomatics Research Labs.
 
-This project is a **real-world FastAPI backend application** developed as part of the **Final Internship Assignment (Feb 2026)** at Innomatics Research Labs.  
-
-The **QuickBite Food Delivery API** simulates a food ordering system where users can browse menu items, place orders, manage carts, and perform various operations through RESTful APIs.
-
----
-
-## 🎯 Objective  
-
-The main objective of this project is to build a fully functional backend system implementing:
-
-- ✅ GET APIs  
-- ✅ POST APIs with Pydantic Validation  
-- ✅ Helper Functions  
-- ✅ CRUD Operations (Create, Read, Update, Delete)  
-- ✅ Multi-step Workflows  
-- ✅ Search, Sorting & Pagination  
+The QuickBite Food Delivery API simulates a real-world food ordering system, enabling users to browse menu items, place orders, manage carts, and interact with the system through well-structured RESTful APIs.
 
 ---
 
-## 📂 Project Type  
+## Objective
+The objective of this project is to design and implement a fully functional backend system incorporating:
 
-👉 **Project Name:** QuickBite Food Delivery API 🍕  
-
----
-
-## ⚙️ Features Implemented  
-
-- 📦 Menu Management System  
-- 🧾 Order Management  
-- 🛒 Cart System with Checkout Workflow  
-- 🔍 Search Functionality (Menu & Orders)  
-- 📊 Sorting Options (Price, Category, Name)  
-- 📄 Pagination Support  
-- ✔️ Input Validation using Pydantic  
-- 🔁 Full CRUD Operations  
-- 📡 RESTful API Design  
+- RESTful API development using FastAPI  
+- Data validation using Pydantic  
+- CRUD operations (Create, Read, Update, Delete)  
+- Multi-step workflows (Cart to Checkout)  
+- Search, Sorting, and Pagination features  
 
 ---
 
-## 🧠 Concepts Covered  
+## Features
+- Menu Management System  
+- Order Processing System  
+- Cart Management with Checkout Workflow  
+- Search functionality for menu items  
+- Sorting based on price, category, and name  
+- Pagination for efficient data handling  
+- Input validation using Pydantic  
+- Fully implemented CRUD operations  
+- Structured and scalable API design  
 
-This project includes all concepts from Day 1 to Day 6 of FastAPI training:
+---
 
-| Day | Concepts |
-|-----|--------|
-| Day 1 | GET APIs, JSON responses |
-| Day 2 | POST APIs, Pydantic models |
-| Day 3 | Helper functions, filtering |
+## Concepts Covered
+
+| Day | Topics |
+|-----|-------|
+| Day 1 | GET APIs and JSON responses |
+| Day 2 | POST APIs and Pydantic models |
+| Day 3 | Helper functions and filtering |
 | Day 4 | CRUD operations |
 | Day 5 | Multi-step workflows |
-| Day 6 | Search, Sort, Pagination |
+| Day 6 | Search, sorting, and pagination |
 
 ---
 
-## 🛠️ Tech Stack  
-
-- **Backend:** FastAPI  
-- **Language:** Python  
-- **Validation:** Pydantic  
-- **Server:** Uvicorn  
-- **Testing:** Swagger UI  
-
----
-
-## 🧪 API Testing  
-
-All APIs are tested using Swagger UI.  
-
-- All 20 endpoints are implemented  
-- Each endpoint is working correctly  
-- Proper request and response validation is applied  
+## Tech Stack
+- Backend Framework: FastAPI  
+- Programming Language: Python  
+- Validation: Pydantic  
+- Server: Uvicorn  
+- API Testing: Swagger UI  
 
 ---
 
-## 🏁 Conclusion  
+## API Testing
+All endpoints have been tested using Swagger UI. The project includes:
 
-This project helped in gaining hands-on experience in:
-
-- FastAPI backend development  
-- API design and structure  
-- Implementing real-world workflows  
-- Building scalable backend systems  
-
-🚀 This project reflects strong backend development skills using FastAPI.
+- Implementation of 20 functional endpoints  
+- Proper request and response handling  
+- Validation for input data  
+- Error handling for edge cases  
 
 ---
 
-👩‍💻 **Author: Mubashsheera Momin**
+## Conclusion
+This project provided hands-on experience in backend development using FastAPI. It demonstrates the ability to design scalable APIs, implement real-world workflows, and build structured backend systems.
+
+---
+
+## Author
+Mubashsheera Momin
